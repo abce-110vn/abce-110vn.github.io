@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 1.6 - Tổng hợp Phần a, b, c</title>
+    <!-- Nhúng Bootstrap 5 từ CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .section-title {
+            background-color: #0d6efd;
+            color: white;
+            padding: 10px 15px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========================================== -->
+    <!-- BÀI 1.6a -->
+    <!-- ========================================== -->
+    <div class="container my-4">
+        <h2 class="section-title">Bài 1.6a: Simple Layout</h2>
+        
+        <!-- Banner Header -->
+        <div class="p-5 bg-light text-center border rounded">
+            <h1 class="display-4 fw-normal">My First Bootstrap Page</h1>
+            <p class="lead text-secondary">Resize this responsive page to see the effect!</p>
+        </div>
+
+        <!-- 3 Cột nội dung -->
+        <div class="row mt-4">
+            <div class="col-sm-4">
+                <h3>Column 1</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris...</p>
+            </div>
+            <div class="col-sm-4">
+                <h3>Column 2</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris...</p>
+            </div>
+            <div class="col-sm-4">
+                <h3>Column 3</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris...</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- BÀI 1.6b -->
+    <!-- ========================================== -->
+    <div class="container-fluid my-4">
+        <div class="container">
+            <h2 class="section-title">Bài 1.6b: Admin Dashboard</h2>
+        </div>
+        
+        <div class="border rounded p-2">
+            <div class="row g-0">
+                <!-- Sidebar bên trái -->
+                <div class="col-md-2 bg-light p-3 border-end">
+                    <h4>Logo</h4>
+                    <div class="nav nav-pills flex-column mt-3">
+                        <a class="nav-link active bg-secondary text-white" href="#">Dashboard</a>
+                        <a class="nav-link text-dark" href="#">Age</a>
+                        <a class="nav-link text-dark" href="#">Gender</a>
+                        <a class="nav-link text-dark" href="#">Geo</a>
+                    </div>
+                </div>
+
+                <!-- Nội dung chính bên phải -->
+                <div class="col-md-10 p-4">
+                    <h2>Dashboard</h2>
+                    <p class="text-muted">Some text..</p>
+
+                    <!-- 4 thẻ Thống kê -->
+                    <div class="row text-center my-4 g-3">
+                        <div class="col-md-3">
+                            <div class="p-3 bg-light border rounded">
+                                <h5 class="text-muted">Users</h5>
+                                <h4>1 Million</h4>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="p-3 bg-light border rounded">
+                                <h5 class="text-muted">Pages</h5>
+                                <h4>100 Million</h4>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="p-3 bg-light border rounded">
+                                <h5 class="text-muted">Sessions</h5>
+                                <h4>10 Million</h4>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="p-3 bg-light border rounded">
+                                <h5 class="text-muted">Bounce</h5>
+                                <h4>30%</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bảng danh sách Text -->
+                    <div class="row bg-light p-3 border rounded mb-3 text-center g-0">
+                        <div class="col-4">Text</div>
+                        <div class="col-4">Text</div>
+                        <div class="col-4">Text</div>
+                    </div>
+                    <div class="row bg-light p-3 border rounded mb-3 text-center g-0">
+                        <div class="col-4">Text</div>
+                        <div class="col-4">Text</div>
+                        <div class="col-4">Text</div>
+                    </div>
+                    <div class="row bg-light p-3 border rounded mb-3 text-center g-0">
+                        <div class="col-4">Text</div>
+                        <div class="col-4">Text</div>
+                        <div class="col-4">Text</div>
+                    </div>
+
+                    <div class="bg-light p-3 border rounded">Text</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- BÀI 1.6c -->
+    <!-- ========================================== -->
+    <div class="container my-4">
+        <h2 class="section-title">Bài 1.6c: Website Layout with Navbar & Sidebar</h2>
+        
+        <div class="border rounded overflow-hidden">
+            <!-- Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Logo</a>
+                    <div class="navbar-nav me-auto">
+                        <a class="nav-link active" href="#">Home</a>
+                        <a class="nav-link" href="#">About</a>
+                        <a class="nav-link" href="#">Projects</a>
+                        <a class="nav-link" href="#">Contact</a>
+                    </div>
+                    <a class="nav-link text-white-50" href="#">Login</a>
+                </div>
+            </nav>
+
+            <!-- Main Content -->
+            <div class="p-4">
+                <div class="row">
+                    <!-- Sidebar Left -->
+                    <div class="col-md-2 mb-3">
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-decoration-none">Link</a></li>
+                            <li><a href="#" class="text-decoration-none">Link</a></li>
+                            <li><a href="#" class="text-decoration-none">Link</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Middle Main Area -->
+                    <div class="col-md-8 mb-3">
+                        <h2>Welcome</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <hr>
+                        <h3>Test</h3>
+                        <p>Lorem ipsum...</p>
+                    </div>
+
+                    <!-- Sidebar Right (ADS) -->
+                    <div class="col-md-2 text-center">
+                        <div class="p-3 bg-light border mb-2">ADS</div>
+                        <div class="p-3 bg-light border">ADS</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="bg-dark text-white text-center py-3">
+                Footer Text
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>
