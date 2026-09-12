@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 2.2</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f2f2f2;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: 760px;
+      background: #efefef;
+      border: 1px solid #d6d6d6;
+      padding: 30px 40px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      width: 200px;
+      height: 150px;
+      background: #d9d9d9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border: 1px solid #cfcfcf;
+    }
+
+    img {
+      width: 140px;
+      height: 120px;
+      object-fit: cover;
+      display: block;
+      background: #cfcfcf;
+    }
+
+    .rounded {
+      border-radius: 12px;
+    }
+
+    .circle {
+      border-radius: 50%;
+    }
+
+    .thumbnail {
+      border-radius: 8px;
+      border: 2px solid #bcbcbc;
+      padding: 8px;
+      background: #f7f7f7;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+      <div class="box">
+        <img class="rounded" src="AA1O7M9X" alt="Rounded image" />
+      </div>
+
+      <div class="box">
+        <img class="circle" src="AA1O7M9X" alt="Circle image" />
+      </div>
+
+      <div class="box">
+        <img class="thumbnail" src="AA1O7M9X" alt="Thumbnail image" />
+      </div>
+    </div>
+  </div>
+</body>
+</html>

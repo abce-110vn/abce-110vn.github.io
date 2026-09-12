@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 2.4</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 40px;
+      color: #222;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 30px 25px;
+    }
+
+    .part {
+      margin: 25px 0;
+    }
+
+    .sub {
+      font-size: 20px;
+      font-weight: 600;
+      margin: 10px 0;
+    }
+
+    .small-title {
+      font-size: 18px;
+      margin: 12px 0 8px;
+      font-weight: 500;
+    }
+
+    .note {
+      font-size: 17px;
+      color: #555;
+      margin: 8px 0 12px;
+    }
+
+    .pagination {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0;
+      margin: 0 0 15px;
+      flex-wrap: wrap;
+    }
+
+    .pagination li {
+      min-width: 28px;
+      text-align: center;
+      padding: 6px 10px;
+      border: 1px solid #d0d0d0;
+      background: #f8f8f8;
+      color: #333;
+    }
+
+    .pagination li.active {
+      background: #e9e9e9;
+      font-weight: 600;
+    }
+
+    .pagination a {
+      text-decoration: none;
+      color: #2c2c2c;
+    }
+
+    .pagination-lg li {
+      padding: 10px 14px;
+      font-size: 18px;
+    }
+
+    .pagination-sm li {
+      padding: 4px 8px;
+      font-size: 14px;
+    }
+
+    .justify-center {
+      justify-content: center;
+    }
+
+    .justify-right {
+      justify-content: flex-end;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="part">
+      <div class="sub">a)</div>
+      <h3 class="sub">Phân trang</h3>
+      <p class="note">Để tạo phân trang cơ bản, thêm class <strong>.pagination</strong>.</p>
+      <ul class="pagination">
+        <li><a href="#">Previous</a></li>
+        <li><a href="#">1</a></li>
+        <li class="active"><a href="#">2</a></li>
+        <li><a href="#">3</a></li>
+        <li><a href="#">Next</a></li>
+      </ul>
+    </div>
+
+    <div class="part">
+      <div class="sub">b)</div>
+      <h3 class="sub">Kích thước khối phân trang</h3>
+      <p class="small-title">Large:</p>
+      <ul class="pagination pagination-lg"><li><a href="#">Previous</a></li><li><a href="#">1</a></li><li><a href="#">2</a></li><li><a href="#">3</a></li><li><a href="#">Next</a></li></ul>
+
+      <p class="small-title">Default:</p>
+      <ul class="pagination"><li><a href="#">Previous</a></li><li><a href="#">1</a></li><li><a href="#">2</a></li><li><a href="#">3</a></li><li><a href="#">Next</a></li></ul>
+
+      <p class="small-title">Small:</p>
+      <ul class="pagination pagination-sm"><li><a href="#">Previous</a></li><li><a href="#">1</a></li><li><a href="#">2</a></li><li><a href="#">3</a></li><li><a href="#">Next</a></li></ul>
+    </div>
+
+    <div class="part">
+      <div class="sub">c)</div>
+      <h3 class="sub">Căn lề phân trang</h3>
+      <p class="note">Dùng class tiện ích để đổi vị trí.</p>
+      <ul class="pagination"><li><a href="#">Previous</a></li><li><a href="#">1</a></li><li><a href="#">2</a></li><li><a href="#">Next</a></li></ul>
+      <ul class="pagination justify-center"><li><a href="#">Previous</a></li><li><a href="#">1</a></li><li><a href="#">2</a></li><li><a href="#">Next</a></li></ul>
+      <ul class="pagination justify-right"><li><a href="#">Previous</a></li><li><a href="#">1</a></li><li><a href="#">2</a></li><li><a href="#">Next</a></li></ul>
+    </div>
+  </div>
+</body>
+</html>

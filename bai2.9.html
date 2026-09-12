@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 2.9</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 40px;
+      color: #222;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 30px 30px 50px;
+      border: 1px solid #ddd;
+    }
+
+    .section {
+      margin-bottom: 35px;
+    }
+
+    .label {
+      display: block;
+      font-size: 22px;
+      font-weight: 600;
+      margin: 10px 0 16px;
+    }
+
+    .card {
+      background: #f8f8f8;
+      border: 1px solid #d9d9d9;
+      padding: 18px 20px;
+      max-width: 480px;
+      box-sizing: border-box;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    .card .subtitle {
+      display: block;
+      margin: 0 0 12px;
+      color: #6c757d;
+      font-size: 20px;
+    }
+
+    .card p {
+      margin: 0 0 14px;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .links {
+      display: flex;
+      gap: 26px;
+      font-size: 18px;
+      font-style: italic;
+    }
+
+    .links a {
+      color: #222;
+      text-decoration: none;
+    }
+
+    .header-card {
+      max-width: 700px;
+      text-align: center;
+      background: #f7f7f7;
+      border: 1px solid #d7d7d7;
+    }
+
+    .header-card .top {
+      font-size: 18px;
+      color: #6c757d;
+      padding: 12px 16px;
+      border-bottom: 1px solid #d7d7d7;
+      background: #f0f0f0;
+    }
+
+    .header-card .body {
+      padding: 24px 18px 18px;
+    }
+
+    .header-card h3 {
+      margin: 0 0 14px;
+      font-size: 30px;
+      font-weight: 700;
+    }
+
+    .header-card p {
+      margin: 0 0 18px;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #4d4d4d;
+      color: #fff;
+      padding: 10px 18px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 16px;
+    }
+
+    .border-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(220px, 1fr));
+      gap: 18px;
+      max-width: 760px;
+    }
+
+    .border-card {
+      background: #f8f8f8;
+      border: 1px solid #ddd;
+      padding: 16px 18px;
+      min-height: 120px;
+    }
+
+    .border-card.primary { border-color: #0d6efd; }
+    .border-card.secondary { border-color: #6c757d; }
+    .border-card.success { border-color: #198754; }
+    .border-card.danger { border-color: #dc3545; }
+    .border-card.dark { border-color: #212529; }
+    .border-card.info { border-color: #0dcaf0; }
+    .border-card.warning { border-color: #ffc107; }
+    .border-card.light { border-color: #ced4da; }
+
+    .border-card h4 {
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+
+    .border-card p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    .text-primary { color: #0d6efd; }
+    .text-secondary { color: #6c757d; }
+    .text-success { color: #198754; }
+    .text-danger { color: #dc3545; }
+    .text-dark { color: #212529; }
+    .text-info { color: #0dcaf0; }
+    .text-warning { color: #ffc107; }
+    .text-light { color: #495057; }
+
+    .three-card {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      max-width: 900px;
+    }
+
+    .mini-card {
+      width: 240px;
+      background: #f7f7f7;
+      border: 1px solid #d9d9d9;
+      padding: 18px 16px 14px;
+    }
+
+    .mini-card h4 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .mini-card p {
+      margin: 0 0 18px;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .mini-card .btn-small {
+      display: inline-block;
+      background: #4b4b4b;
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .profile-box {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      max-width: 900px;
+      margin-top: 20px;
+    }
+
+    .profile-card {
+      width: 330px;
+      border: 1px solid #ddd;
+      background: #f7f7f7;
+      padding: 18px;
+    }
+
+    .avatar {
+      width: 100%;
+      height: 240px;
+      background: linear-gradient(180deg, #d8d8d8 0%, #bdbdbd 100%);
+      border-radius: 8px 8px 0 0;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+
+    .avatar::before {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      background: #d0d0d0;
+      border-radius: 50%;
+      left: 50%;
+      top: 24px;
+      transform: translateX(-50%);
+    }
+
+    .avatar::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 120px;
+      background: #c7c7c7;
+      border-radius: 50% 50% 0 0;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+    }
+
+    .profile-name {
+      font-size: 24px;
+      font-weight: 500;
+      margin: 0 0 14px;
+    }
+
+    .profile-btn {
+      display: inline-block;
+      background: #4d4d4d;
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 18px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="section">
+      <span class="label">a) Tạo card có tiêu đề và vài liên kết</span>
+      <div class="card">
+        <h3>Eiffel Tower</h3>
+        <span class="subtitle">Champ de Mars, Paris, France</span>
+        <p>Built in 1889 Eiffel Tower is one of the most iconic landmarks in the world.</p>
+        <div class="links">
+          <a href="#">View pictures</a>
+          <a href="#">Learn more</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <span class="label">b) Tạo Card có Header và Footer</span>
+      <div class="header-card">
+        <div class="top">Featured</div>
+        <div class="body">
+          <h3>NASA Launched Solar Probe</h3>
+          <p>NASA launched Parker space probe in 2018 with the mission of making observations of the outer corona of the Sun. It is the first-ever mission to "touch" the Sun.</p>
+          <a href="#" class="btn">Know more</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <span class="label">c) Tạo card có đường viền và nội dung</span>
+      <div class="border-grid">
+        <div class="border-card primary"><h4 class="text-primary">Primary card title</h4><p>Some dummy text to make up the card's content. You can replace it anytime.</p></div>
+        <div class="border-card secondary"><h4 class="text-secondary">Secondary card title</h4><p>Some dummy text to make up the card's content. You can replace it anytime.</p></div>
+        <div class="border-card success"><h4 class="text-success">Success card title</h4><p>Some dummy text to make up the card's content. You can replace it anytime.</p></div>
+        <div class="border-card danger"><h4 class="text-danger">Danger card title</h4><p>Some dummy text to make up the card's content. You can replace it anytime.</p></div>
+        <div class="border-card dark"><h4 class="text-dark">Dark card title</h4><p>Some dummy text to make up the card's content. You can replace it anytime.</p></div>
+        <div class="border-card info"><h4 class="text-info">Info card title</h4><p>Some dummy text to make up the card's content. You can replace it anytime.</p></div>
+        <div class="border-card warning"><h4 class="text-warning">Warning card title</h4><p>Some dummy text to make up the card's content. You can replace it anytime.</p></div>
+        <div class="border-card light"><h4 class="text-light">Light card title</h4><p>Some dummy text to make up the card's content. You can replace it anytime.</p></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <span class="label">d) Căn chỉnh nội dung bên trong Card</span>
+      <div class="three-card">
+        <div class="mini-card">
+          <h4>Card title</h4>
+          <p>Some dummy text to make up the card's content. You can replace it anytime.</p>
+          <a href="#" class="btn-small">Know more</a>
+        </div>
+        <div class="mini-card">
+          <h4>Card title</h4>
+          <p>Some dummy text to make up the card's content. You can replace it anytime.</p>
+          <a href="#" class="btn-small">Know more</a>
+        </div>
+        <div class="mini-card">
+          <h4>Card title</h4>
+          <p>Some dummy text to make up the card's content. You can replace it anytime.</p>
+          <a href="#" class="btn-small">Know more</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <span class="label">e) Tạo card hiển thị thông tin cá nhân</span>
+      <div class="profile-box">
+        <div class="profile-card">
+          <div class="avatar"></div>
+          <div class="profile-name">Nguyễn Văn A</div>
+          <a href="#" class="profile-btn">View Profile</a>
+        </div>
+
+        <div class="profile-card">
+          <div class="avatar"></div>
+          <div class="profile-name">Nguyễn Văn A</div>
+          <a href="#" class="profile-btn">View Profile</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
