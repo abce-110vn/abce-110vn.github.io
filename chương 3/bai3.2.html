@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 3.2: Tạo button group theo mẫu</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; line-height: 1.6; }
+        .btn-group { display: inline-flex; border-radius: 4px; overflow: hidden; margin-bottom: 15px; }
+        .btn { padding: 8px 16px; border: 1px solid #444; background: #343a40; color: white; cursor: pointer; }
+        .btn-group .btn:not(:last-child) { border-right: 1px solid #555; }
+    </style>
+</head>
+<body>
+    <h3>a) Nhóm nút đơn giản</h3>
+    <div class="btn-group">
+        <button class="btn">Home</button>
+        <button class="btn">About</button>
+        <button class="btn">Services</button>
+    </div>
+
+    <h3>b) Nhóm nút có icon</h3>
+    <div class="btn-group">
+        <button class="btn">👁️ View</button>
+        <button class="btn">✏️ Edit</button>
+        <button class="btn">🗑️ Delete</button>
+    </div>
+
+    <h3>c) Nhóm nút định dạng văn bản</h3>
+    <div class="btn-group">
+        <button class="btn"><b>T</b></button>
+        <button class="btn"><b>B</b></button>
+        <button class="btn"><i>I</i></button>
+        <button class="btn"><u>U</u></button>
+    </div>
+
+</body>
+</html>

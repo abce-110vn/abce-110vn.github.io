@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 3.3: Tạo button group lồng nhau</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .btn-group { display: inline-flex; position: relative; }
+        .btn { padding: 8px 16px; border: 1px solid #444; background: #343a40; color: white; cursor: pointer; }
+        .dropdown { position: relative; display: inline-block; }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        .dropdown-content a { color: black; padding: 10px 14px; text-decoration: none; display: block; }
+        .dropdown-content a:hover { background-color: #f1f1f1; }
+        .dropdown:hover .dropdown-content { display: block; }
+    </style>
+</head>
+<body>
+
+    <h2>Bài 3.3: Tạo button group lồng nhau</h2>
+
+    <div class="btn-group">
+        <button class="btn">Home</button>
+        <button class="btn">About</button>
+        <div class="dropdown">
+            <button class="btn">Services ▾</button>
+            <div class="dropdown-content">
+                <a href="#">Web Design</a>
+                <a href="#">Web Development</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
