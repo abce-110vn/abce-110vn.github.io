@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 3.1: Tạo các Buttons theo mẫu</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; line-height: 1.6; }
+        .btn { padding: 6px 12px; margin: 2px; border: 1px solid transparent; border-radius: 4px; cursor: pointer; }
+        .btn-default { background: #e7e7e7; color: black; border-color: #ccc; }
+        .btn-primary { background: #007bff; color: white; }
+        .btn-success { background: #28a745; color: white; }
+        .btn-info { background: #17a2b8; color: white; }
+        .btn-warning { background: #ffc107; color: black; }
+        .btn-danger { background: #dc3545; color: white; }
+        .btn-dark { background: #343a40; color: white; }
+        .btn-light { background: #f8f9fa; color: black; border-color: #ccc; }
+        
+        .btn-outline { background: transparent; }
+        .btn-outline-primary { border-color: #007bff; color: #007bff; }
+        .btn-outline-secondary { border-color: #6c757d; color: #6c757d; }
+        .btn-outline-success { border-color: #28a745; color: #28a745; }
+        .btn-outline-info { border-color: #17a2b8; color: #17a2b8; }
+        .btn-outline-danger { border-color: #dc3545; color: #dc3545; }
+        .btn-outline-dark { border-color: #343a40; color: #343a40; }
+        
+        .btn-lg { padding: 10px 20px; font-size: 18px; }
+        .btn-sm { padding: 4px 8px; font-size: 12px; }
+        .disabled { opacity: 0.65; cursor: not-allowed; }
+    </style>
+</head>
+<body>
+    <h3>a) Định nghĩa các class buttons</h3>
+    <button class="btn btn-default">Default Button</button>
+    <button class="btn btn-primary">Primary Button</button>
+    <button class="btn btn-success">Success Button</button>
+    <button class="btn btn-info">Info Button</button>
+    <button class="btn btn-warning">Warning Button</button>
+    <button class="btn btn-danger">Danger Button</button>
+    <a href="#" class="btn btn-light" style="text-decoration:none;">Link Button</a>
+
+    <h3>b) Button với đường viền</h3>
+    <button class="btn btn-outline btn-outline-primary">Primary</button>
+    <button class="btn btn-outline btn-outline-secondary">Secondary</button>
+    <button class="btn btn-outline btn-outline-success">Success</button>
+    <button class="btn btn-outline btn-outline-info">Info</button>
+    <button class="btn btn-outline btn-outline-danger">Danger</button>
+    <button class="btn btn-outline btn-outline-dark">Dark</button>
+
+    <h3>c) Kích thước của button</h3>
+    <button class="btn btn-dark btn-lg">Nút to</button>
+    <button class="btn btn-dark">Kích thước mặc định</button>
+    <button class="btn btn-dark btn-sm">Nút nhỏ</button>
+
+    <h3>d) Thành phần của Button</h3>
+    <a href="#" class="btn btn-default" style="text-decoration:none;">Button chứa link</a>
+    <button class="btn btn-default">Button</button>
+    <input type="button" class="btn btn-default" value="Input Button">
+    <input type="submit" class="btn btn-default" value="Submit Button">
+
+    <h3>e) Trạng thái của nút</h3>
+    <button class="btn btn-dark">Nút bình thường</button>
+    <button class="btn btn-dark">Nút có thể click</button>
+    <button class="btn btn-default disabled" disabled>Nút không thể click</button>
+    <a href="#" class="btn btn-default disabled" style="pointer-events: none; text-decoration:none;">Link không thể click</a>
+
+    <h3>f) Nút đang load</h3>
+    <p>Thêm trạng thái đang load cho nút:</p>
+    <button class="btn btn-dark" disabled>⏳ Loading...</button>
+
+</body>
+</html>
